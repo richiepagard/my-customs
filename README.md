@@ -1,8 +1,8 @@
 ## My XTerm Terminal Customization
 
 #### Usage
-- Clone it and copy the `.Xresources` file to the `/home/[username]`
-- And go to the location of `.Xresources` file then enter this command:
+- Clone it and copy `dot_files/.Xresources` to `/home/[username]/.Xresources`
+- Go to the location of `.Xresources`, then enter this command:
 ```sh
 xrdb -merge .Xresources
 ```
@@ -21,7 +21,7 @@ xrdb -merge .Xresources
 ## My ZSH Theme Customization
 
 ### Usages
-- Close the repository or just copy the `macos_terminal.zsh-theme` file to the `/home/[username]/.oh-my-zsh/themes/` path.
+- Clone the repository or just copy `macos_terminal.zsh-theme` to `/home/[username]/.oh-my-zsh/themes/`.
 
 ### Notes
 I made this in my free time, based on the source code of other themes. I use it now, and I especially like it because *I made it*-it makes me feel cool.
@@ -48,4 +48,55 @@ Nowadays I really work with this terminal emulator and I really like it, it made
 ### Links
 - [Alacritty GitHub Repository](https://github.com/alacritty/alacritty)
 - [Alacritty Configuration Documents](https://alacritty.org/config-alacritty.html)
-- [Alacritty Installation Giude](https://github.com/alacritty/alacritty/blob/master/INSTALL.md)
+- [Alacritty Installation Guide](https://github.com/alacritty/alacritty/blob/master/INSTALL.md)
+
+---
+
+## My Vim Configuration
+
+### Usages
+1. Clone the repository or copy `dot_files/.vimrc` to `/home/[username]/.vimrc`.
+2. Install [Vundle](https://github.com/VundleVim/Vundle.vim) in `~/.vim/bundle/Vundle.vim`.
+3. Open Vim and run `:PluginInstall` to install the configured plugins.
+4. Restart Vim to apply the configuration.
+
+### Features
+- Vundle plugin management
+- Gruvbox and evening colorschemes
+- Python indentation and whitespace highlighting
+- YouCompleteMe code completion and definition navigation
+- Syntastic and vim-flake8 syntax and style checking
+- Line numbers, folding, and persistent undo levels
+
+### Notes
+This configuration includes YouCompleteMe, so it may need additional build dependencies on some operating systems. Make sure Vim is compiled with Python support before using YouCompleteMe.
+
+### Links
+- [Vundle GitHub Repository](https://github.com/VundleVim/Vundle.vim)
+- [YouCompleteMe GitHub Repository](https://github.com/ycm-core/YouCompleteMe)
+- [Gruvbox GitHub Repository](https://github.com/morhetz/gruvbox)
+
+---
+
+## My Docker Helper CLI
+
+### Usages
+1. Clone the repository and enter the repository directory.
+2. Make the script executable:
+```sh
+chmod +x docker_commands.sh
+```
+3. Run the Docker helper CLI:
+```sh
+./docker_commands.sh
+```
+
+### Features
+- Show running containers
+- Show all containers
+- Stop a running container
+- Remove a container
+- Show container data as JSON
+
+### Notes
+Docker must be running and your user must have permission to use the Docker CLI. The JSON view requires `jq` to format the Docker output.
